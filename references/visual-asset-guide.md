@@ -38,7 +38,9 @@ assets/screenshots/03_error-retry-flow.png
 
 ## Diagram Rules
 
-Use Mermaid for diagrams when the target platform supports it or when Markdown portability matters. Export to PNG/SVG when the publishing platform does not render Mermaid.
+Use Excalidraw as the default tool for custom diagrams. Create the diagram in [Excalidraw](https://excalidraw.com/), keep the scene editable when possible, then export PNG or SVG into `assets/diagrams/`.
+
+Use Mermaid only when the target platform directly supports it and text-based portability is more useful than a hand-drawn explanatory diagram.
 
 Common choices:
 
@@ -49,6 +51,14 @@ Common choices:
 - Comparison: Markdown table or quadrant diagram
 
 A diagram should have one dominant idea. Split crowded diagrams.
+
+Excalidraw is especially useful for:
+
+- System architecture overviews.
+- Data flow and request lifecycle diagrams.
+- Before/after comparisons.
+- Troubleshooting or decision flows.
+- Mental-model sketches adapted from a spoken explanation in a video.
 
 ## Icon Rules
 

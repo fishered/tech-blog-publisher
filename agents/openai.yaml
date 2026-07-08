@@ -1,4 +1,4 @@
 interface:
   display_name: "Tech Blog Publisher"
   short_description: "Bilingual technical blogs with visuals."
-  default_prompt: "Use $tech-blog-publisher to turn my technical video or article into Chinese and English publish-ready Markdown with screenshots and diagrams."
+  default_prompt: "Use $tech-blog-publisher to turn my technical video or article into Chinese and English publish-ready Markdown with screenshots and Excalidraw diagrams."

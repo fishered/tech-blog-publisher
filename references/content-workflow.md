@@ -41,6 +41,8 @@ Prefer a reader journey over a transcript summary:
 5. Call out pitfalls, tradeoffs, and debugging signals.
 6. End with a compact checklist or takeaways.
 
+When the source explains relationships or flow better than a screenshot can show, plan an Excalidraw diagram instead of forcing a weak screenshot.
+
 Use this section pattern when unsure:
 
 ```markdown
@@ -74,5 +76,5 @@ Deliver these files when the user asks for Markdown output:
 - `en.md`: English publish-ready article.
 - `visual-manifest.json`: asset inventory and source mapping.
 - `assets/screenshots/`: selected screenshots from video or source material.
-- `assets/diagrams/`: generated diagrams or exported Mermaid/SVG/PNG.
+- `assets/diagrams/`: Excalidraw exports or other generated diagrams in PNG/SVG form.
 - `assets/icons/`: icons only when useful for compact labels.

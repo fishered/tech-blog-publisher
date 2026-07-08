@@ -27,7 +27,7 @@ Transform technical source material into a polished bilingual technical blog pac
    - Sections that need verification from source material.
 5. Read the minimum references needed:
    - `references/content-workflow.md` for source analysis, outline, blog shaping, and final package rules.
-   - `references/visual-asset-guide.md` for screenshot selection, diagram choices, icon use, and image naming.
+   - `references/visual-asset-guide.md` for screenshot selection, Excalidraw-first diagram choices, icon use, and image naming.
    - `references/bilingual-markdown-standards.md` for Chinese/English localization and Markdown conventions.
    - `references/technical-depth-taxonomy.md` when deciding depth for beginner, intermediate, senior, or architecture audiences.
 6. Draft `zh.md` first when the user is Chinese or the source is Chinese; otherwise draft the source-language version first. Then create the other language as a localized technical article, not a literal translation.
@@ -68,6 +68,7 @@ For technical videos:
 2. If no transcript exists, extract or transcribe audio with available tools. Keep timestamps when possible.
 3. Extract screenshots around transitions, demos, terminal output, architecture slides, UI states, benchmark charts, and key visual explanations.
 4. Do not use blurry, duplicated, or purely decorative frames. Replace weak frames with diagrams when the concept is better explained structurally.
+5. When a custom diagram is needed, draw it in Excalidraw and export the final asset into `assets/diagrams/`.
 5. When a video contains copyrighted slides or proprietary UI, use minimal necessary screenshots and summarize rather than reproducing large slide text.
 
 ## Visual Standards
@@ -75,7 +76,7 @@ For technical videos:
 Use visuals as evidence or explanation:
 
 - Screenshots: actual UI, terminal output, architecture slide, demo state, or benchmark chart from the source.
-- Diagrams: architecture, sequence, data flow, lifecycle, comparison, troubleshooting flow, or mental model.
+- Diagrams: architecture, sequence, data flow, lifecycle, comparison, troubleshooting flow, or mental model. Prefer Excalidraw for custom diagrams.
 - Icons: small labels or section markers only; never use them as filler.
 
 Every visual must have:
@@ -93,6 +94,7 @@ Every visual must have:
 - Turn long spoken explanations into a tighter written structure; remove filler, repetition, and verbal scaffolding.
 - Keep Chinese natural and practical; keep English idiomatic and technically precise.
 - Use diagrams for relationships and processes; use screenshots for concrete evidence.
+- Prefer Excalidraw when drawing diagrams from scratch, then export PNG or SVG for the article package.
 - Ensure `zh.md` and `en.md` are peers: same technical content, equivalent visuals, localized titles and summaries.
 
 ## Script Usage
